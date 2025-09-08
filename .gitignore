@@ -1,0 +1,73 @@
+# === Root Monorepo Git Ignore ===
+# Covers client, server, shared packages, and kiosk scripts.
+
+# Node / TypeScript
+**/node_modules/
+**/dist/
+**/build/
+**/out/
+**/.turbo/
+*.tsbuildinfo
+
+# Vite / React
+**/.vite
+**/vite.stats.*
+
+# Logs & diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+report.[0-9]*
+*.pid
+*.pid.lock
+
+# Test coverage
+coverage/
+*.lcov
+
+# Environment files (keep example)
+*.env
+!.env.example
+.env.local
+.env.*.local
+
+# Cache / temporary
+.tmp/
+.temp/
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
+# Archives / packages
+*.tgz
+
+# Kiosk / runtime artifacts (future placeholders)
+chromium-profile/
+
+# Generated assets (if/when build pipeline adds these)
+service-worker-dist/
+_sw.js
+sw-dist/
+
+# Lockfiles (kept intentionally) - uncomment to ignore if desired
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Local scripts/output
+logs/
+

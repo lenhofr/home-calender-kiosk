@@ -1,0 +1,13 @@
+[Unit]
+Description=Home Calendar Kiosk Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/bash /home-calendar-kiosk/home-calendar-kiosk/scripts/start-kiosk.sh
+Restart=always
+User=pi
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/pi/.Xauthority
+
+[Install]
+WantedBy=multi-user.target
