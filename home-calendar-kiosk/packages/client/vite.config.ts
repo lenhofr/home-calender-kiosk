@@ -4,14 +4,16 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   const serverPort = env.VITE_SERVER_PORT || '5000';
+  const host = env.HOST || 'localhost';
   return {
     plugins: [react()],
     server: {
       port: 3000,
-      open: true,
+      host,
+      open: false,
       proxy: {
         '/api': {
-          target: `http://localhost:${serverPort}`,
+          target: `http://${host}:${serverPort}`,
           changeOrigin: true,
         },
       },

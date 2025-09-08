@@ -2,6 +2,7 @@
 set -euo pipefail
 
 # Optional first arg: mock (true/false). If provided, override MOCK_MODE for server.
+# For LAN/tablet testing use ./run-lan.sh which binds host 0.0.0.0 and prints LAN URL.
 MOCK=${1:-}
 PORT=${PORT:-5000}
 
